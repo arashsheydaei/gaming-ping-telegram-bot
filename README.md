@@ -9,6 +9,10 @@
 
 </div>
 
+<p align="center">[![Live bot](https://img.shields.io/badge/🤖_Live_bot-@paladinxsc__bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/paladinxsc_bot)</p>
+
+> Source code is private — try the live version. · کد خصوصیه؛ نسخه‌ی زنده رو ببینید.
+
 ## ✨ Gaming Ping Service — Bot & Website
 
 A Telegram bot and website that automatically create, manage and sell gaming ping-reduction services, with payments and an admin panel.
